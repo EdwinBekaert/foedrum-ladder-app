@@ -1,3 +1,4 @@
 import { welcome } from './welcome.mjs';
 
-console.log(welcome('visitor'));
+// `npm start -- Ada` welcomes Ada; with no name, a visitor.
+console.log(welcome(process.argv[1] ?? 'visitor'));
